@@ -1,0 +1,103 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width:100%;
+    background-color: black;
+}
+
+
+main{
+    margin:30px;
+    height: 100%;
+    width: auto;
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: 25% 25% 25% 25%;
+    grid-template-rows: 15% 20% 25% 15% 25%;
+    gap: 7px;
+    grid-template-areas:
+    "left-top topcenter-1 topcenter-2  right-top"
+    "left-top topcenter-1 topcenter-2  right-mid"
+    "left-bottom  center-1 topcenter-2 right-mid"
+    "left-bottom  center-2 right-bottom right-bottom"
+    "left-bottom  btm-center right-bottom right-bottom ";
+    
+
+
+
+}
+
+.left-top{
+    border-radius: 2rem;
+    grid-area:left-top ;
+}
+.left-top img{
+    width:100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: inherit;
+}
+.left-bottom{
+    background-color:blanchedalmond;
+     border-radius: 2rem;
+     grid-area:left-bottom ;
+
+}
+.left-bottom img{
+object-fit: cover;
+width: 100%;
+height:auto;
+}
+
+.topcenter-1{
+    background-color: blue;
+     border-radius: 2rem;
+     grid-area: topcenter-1;
+}
+.topcenter-2{
+    background-color: blueviolet;
+     border-radius: 2rem;
+     grid-area: topcenter-2;
+}
+.center-1{
+    background-color: brown;
+     border-radius: 2rem;
+     grid-area:center-1 ;
+}
+.center-2{
+    background-color: rgb(175, 131, 66);
+     border-radius: 2rem;
+     grid-area:center-2 ;
+}
+.btm-center{
+    background-color: rgb(174, 174, 228);
+     border-radius: 2rem;
+     grid-area:btm-center ;
+}
+
+
+.right-top{
+    background-color: rgb(158, 116, 197);
+     border-radius: 2rem;
+     grid-area:right-top ;
+}
+.right-bottom{
+    background-color: aquamarine;
+     border-radius: 2rem;
+     grid-area:right-bottom ;
+}
+.right-mid{
+
+    border-radius: 2rem;
+    grid-area:right-mid ;
+}
+.right-mid img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: inherit;
+}
